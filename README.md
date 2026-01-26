@@ -26,3 +26,8 @@ The goal is to build intuition rather than maximize accuracy.
 ---
 
 ## 📂 Project Structure
+## 📊 Results & Learnings
+- Deeper networks showed unstable training without proper initialization
+- Overfitting was observed when model complexity increased on limited data
+- Loss curve visualization helped identify training failures early
+
