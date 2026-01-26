@@ -1,1 +1,34 @@
+┌──────────────┐
+│   Dataset    │
+└──────┬───────┘
+       ↓
+┌──────────────┐
+│ Preprocessing│
+│ (Scaling,    │
+│ Cleaning)    │
+└──────┬───────┘
+       ↓
+┌──────────────┐
+│ Model Design │
+│ (NN Depth,   │
+│ Activation)  │
+└──────┬───────┘
+       ↓
+┌──────────────┐
+│   Training   │
+│ (Optimizer, │
+│ Loss Fn)    │
+└──────┬───────┘
+       ↓
+┌──────────────┐
+│ Failure Case │
+│ Observation  │
+│ (Overfitting,│
+│ Vanishing)   │
+└──────┬───────┘
+       ↓
+┌──────────────┐
+│ Visualization│
+│ & Analysis   │
+└──────────────┘
 
