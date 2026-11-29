@@ -53,11 +53,11 @@ The goal is to build intuition rather than maximize accuracy.
 
 
 
-
-
-
-
-
+icacls "linc.pem" /inheritance:r
+icacls "linc.pem" /remove "PAVILION-14\CodexSandboxUsers"
+icacls "linc.pem" /grant:r "%USERNAME%:R"
+icacls "linc.pem"
+ssh -i "linc.pem" ec2-user@3.109.155.133
 
 # ==================================================
 # JENKINS INSTALLATION
